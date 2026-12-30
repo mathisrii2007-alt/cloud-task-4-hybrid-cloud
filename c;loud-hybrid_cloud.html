@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hybrid Cloud Simulation</title>
+<style>:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;max-width:480px;margin:auto;padding:16px}input,select,button{font:inherit;padding:10px;margin:4px 0;box-sizing:border-box}label,input,select{display:block;width:100%}li{margin:8px 0}.bar{height:18px;background:#1677a8}</style></head><body><h2>Hybrid Cloud Simulation</h2>
+<input id="n" placeholder="File name" aria-label="File name"><button onclick="add()">Add to private cloud</button>
+<h3>Private cloud</h3><ul id="pr"></ul><h3>Public cloud</h3><ul id="pu"></ul>
+<script>
+function add(){if(!n.value.trim())return;const li=document.createElement("li"),b=document.createElement("button");li.textContent=n.value+" ";b.textContent="Move";b.onclick=()=>(li.parentNode===pr?pu:pr).append(li);li.append(b);pr.append(li);n.value=""}
+</script></body></html>
